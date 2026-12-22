@@ -1,6 +1,6 @@
 # Oi, eu sou o Lucas Prado 👋
 
-Tenho 8 anos de suporte técnico. A maior parte foi no GrandChef, sistema de automação para bares e restaurantes com comanda eletrônica, e depois na SoftBR, que revende produtos da TOTVS. Estudo Tecnologia em Sistemas para Internet no IFMS e crio automações com apoio de inteligência artificial.
+Tenho cerca de 7 anos de suporte técnico. A maior parte foi no GrandChef, sistema de automação para bares e restaurantes com comanda eletrônica, e depois na SoftBR, que revende produtos da TOTVS. Estudo Tecnologia em Sistemas para Internet no IFMS e crio automações com apoio de inteligência artificial.
 
 **Busco vagas de helpdesk, suporte técnico e desenvolvimento com IA**, em Aquidauana (MS) ou remotas.
 
